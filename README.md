@@ -6,6 +6,18 @@ A cute, cozy digital library that recommends books based on two things:
 New here? Read **[docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md)**. It explains the workflow,
 system design, and how every file connects.
 
+## Screenshots
+
+**1. Tell it what you like and how you want to feel**
+
+![BookNooks home screen: genre and feeling choices, with the librarian's settings in the sidebar](docs/images/app-home.png)
+
+**2. Get five books from the 5,000-book catalog**
+
+![BookNooks results: five romance recommendations with covers, subjects, mood tags and Open Library links](docs/images/app-results.png)
+
+*Shown: Romance Reader profile, Romance + Romantic, TF-IDF ranking.*
+
 ## Quick start
 
 ```bash
@@ -16,6 +28,30 @@ python3 -m pip install -r requirements.txt
 streamlit run app.py                    # the cozy web app
 python3 -m src.recommendation.terminal  # the same recommender in the terminal
 python3 -m pytest                       # run the automatic tests
+```
+
+## Folder layout
+
+```
+BookNooks/
+├── app.py                  # Streamlit web app
+├── requirements.txt
+├── src/
+│   ├── data/               # Open Library collection (API + monthly dump)
+│   ├── features/           # mood tagger and catalog builder
+│   ├── recommendation/     # preferences, ranking engine, covers, terminal app
+│   ├── evaluation/         # data quality, human/AI review summaries, report checks
+│   └── inference/          # HTML catalog viewer
+├── data/
+│   ├── raw/                # Open Library API snapshots (multi-GB dumps are git-ignored)
+│   └── processed/          # 5,000-book catalogs (v1 and v2 mood tags)
+├── results/
+│   ├── metrics/            # coverage, data quality, untagged-book analysis
+│   ├── experiments/        # human reviews (R01, R02), AI judge, pairwise pilot, report sections
+│   └── figures/            # generated HTML table
+├── docs/                   # how-it-works guide, report checklist, screenshots
+├── research_log/           # dated log of decisions and results
+└── tests/                  # pytest suite
 ```
 
 ## Where things live

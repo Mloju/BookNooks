@@ -1,6 +1,5 @@
 requests
 pandas
-jupyter
 scikit-learn
 streamlit
 pytest

@@ -18,3 +18,6 @@ venv/
 
 # Open Library monthly source dumps are multi-gigabyte and should stay local
 data/raw/ol_dump_*.txt.gz
+
+# Test and tool caches
+.pytest_cache/
