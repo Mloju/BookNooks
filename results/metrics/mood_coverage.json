@@ -1,0 +1,82 @@
+{
+  "catalog": "data/processed/books_sample_5000_with_moods_v2.csv",
+  "books": 5000,
+  "definitions": {
+    "tagged": "at least one of the 8 moods",
+    "undetermined": "text or subjects were available but no rule matched",
+    "unknown": "v1 only: no description, so v1 did not try"
+  },
+  "v1": {
+    "status_counts": {
+      "unknown": 3652,
+      "undetermined": 542,
+      "tagged": 806
+    },
+    "tagged": 806,
+    "untagged": 4194,
+    "coverage": 0.1612,
+    "by_description_stratum": {
+      "description_50_plus_words": {
+        "books": 731,
+        "tagged": 613,
+        "coverage": 0.8386
+      },
+      "description_under_50_words": {
+        "books": 617,
+        "tagged": 193,
+        "coverage": 0.3128
+      },
+      "no_description": {
+        "books": 3652,
+        "tagged": 0,
+        "coverage": 0.0
+      }
+    },
+    "label_counts": {
+      "hopeful": 135,
+      "dark": 245,
+      "suspenseful": 331,
+      "adventurous": 280,
+      "romantic": 274,
+      "reflective": 92,
+      "mysterious": 124,
+      "humorous": 44
+    }
+  },
+  "v2": {
+    "status_counts": {
+      "undetermined": 1518,
+      "tagged": 3482
+    },
+    "tagged": 3482,
+    "untagged": 1518,
+    "coverage": 0.6964,
+    "by_description_stratum": {
+      "description_50_plus_words": {
+        "books": 731,
+        "tagged": 667,
+        "coverage": 0.9124
+      },
+      "description_under_50_words": {
+        "books": 617,
+        "tagged": 435,
+        "coverage": 0.705
+      },
+      "no_description": {
+        "books": 3652,
+        "tagged": 2380,
+        "coverage": 0.6517
+      }
+    },
+    "label_counts": {
+      "hopeful": 164,
+      "dark": 691,
+      "suspenseful": 502,
+      "adventurous": 794,
+      "romantic": 780,
+      "reflective": 1066,
+      "mysterious": 847,
+      "humorous": 129
+    }
+  }
+}

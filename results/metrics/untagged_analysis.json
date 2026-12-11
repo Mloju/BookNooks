@@ -1,0 +1,275 @@
+{
+  "generated_on": "2026-12-11",
+  "catalog": "books_sample_5000_with_moods_v2.csv",
+  "rules_changed": false,
+  "untagged_in_catalog": 1518,
+  "evaluation_books_excluded": 65,
+  "untagged_evaluation_books_excluded": 15,
+  "untagged": {
+    "books": 1503,
+    "by_evidence": {
+      "description_50_plus_words": {
+        "books": 59,
+        "share": 0.039
+      },
+      "description_under_50_words": {
+        "books": 182,
+        "share": 0.121
+      },
+      "no_description": {
+        "books": 1262,
+        "share": 0.84
+      }
+    },
+    "by_specific_subject_count": {
+      "0": {
+        "books": 214,
+        "share": 0.142
+      },
+      "1-2": {
+        "books": 537,
+        "share": 0.357
+      },
+      "3+": {
+        "books": 752,
+        "share": 0.5
+      }
+    },
+    "by_catalog_category": {
+      "Children and young adult": {
+        "books": 282,
+        "share": 0.188
+      },
+      "Fantasy": {
+        "books": 301,
+        "share": 0.2
+      },
+      "Historical fiction": {
+        "books": 205,
+        "share": 0.136
+      },
+      "Nonfiction, arts and sciences": {
+        "books": 336,
+        "share": 0.224
+      },
+      "Poetry and drama": {
+        "books": 91,
+        "share": 0.061
+      },
+      "Science fiction": {
+        "books": 288,
+        "share": 0.192
+      }
+    },
+    "median_subjects": 5
+  },
+  "tagged_for_comparison": {
+    "books": 3432,
+    "by_evidence": {
+      "description_50_plus_words": {
+        "books": 627,
+        "share": 0.183
+      },
+      "description_under_50_words": {
+        "books": 435,
+        "share": 0.127
+      },
+      "no_description": {
+        "books": 2370,
+        "share": 0.691
+      }
+    },
+    "by_specific_subject_count": {
+      "0": {
+        "books": 13,
+        "share": 0.004
+      },
+      "1-2": {
+        "books": 853,
+        "share": 0.249
+      },
+      "3+": {
+        "books": 2566,
+        "share": 0.748
+      }
+    },
+    "by_catalog_category": {
+      "Adventure and western": {
+        "books": 448,
+        "share": 0.131
+      },
+      "Biography and memoir": {
+        "books": 450,
+        "share": 0.131
+      },
+      "Children and young adult": {
+        "books": 163,
+        "share": 0.047
+      },
+      "Fantasy": {
+        "books": 147,
+        "share": 0.043
+      },
+      "Historical fiction": {
+        "books": 242,
+        "share": 0.071
+      },
+      "Horror": {
+        "books": 450,
+        "share": 0.131
+      },
+      "Mystery and crime": {
+        "books": 445,
+        "share": 0.13
+      },
+      "Nonfiction, arts and sciences": {
+        "books": 115,
+        "share": 0.034
+      },
+      "Poetry and drama": {
+        "books": 361,
+        "share": 0.105
+      },
+      "Romance": {
+        "books": 450,
+        "share": 0.131
+      },
+      "Science fiction": {
+        "books": 161,
+        "share": 0.047
+      }
+    },
+    "median_subjects": 5
+  },
+  "untagged_with_only_broad_labels_and_no_description": 205,
+  "untagged_with_description_50_plus_words": 59,
+  "top_specific_subjects_among_untagged": [
+    [
+      "fairy tales",
+      37
+    ],
+    [
+      "comics & graphic novels, science fiction",
+      36
+    ],
+    [
+      "comic books, strips",
+      36
+    ],
+    [
+      "folklore",
+      34
+    ],
+    [
+      "picture books",
+      30
+    ],
+    [
+      "exhibitions",
+      29
+    ],
+    [
+      "mythology",
+      26
+    ],
+    [
+      "magic",
+      25
+    ],
+    [
+      "congresses",
+      25
+    ],
+    [
+      "art",
+      22
+    ],
+    [
+      "animals",
+      22
+    ],
+    [
+      "religion",
+      21
+    ],
+    [
+      "pictorial works",
+      21
+    ],
+    [
+      "toy and movable books",
+      20
+    ],
+    [
+      "in literature",
+      18
+    ],
+    [
+      "romans, nouvelles, etc. pour la jeunesse",
+      17
+    ],
+    [
+      "politics and government",
+      16
+    ],
+    [
+      "science",
+      16
+    ],
+    [
+      "picture books for children",
+      15
+    ],
+    [
+      "short stories",
+      15
+    ],
+    [
+      "management",
+      14
+    ],
+    [
+      "specimens",
+      14
+    ],
+    [
+      "theater",
+      14
+    ],
+    [
+      "american science fiction",
+      14
+    ],
+    [
+      "translations into english",
+      14
+    ]
+  ],
+  "broad_labels_used": [
+    "american literature",
+    "children and young adult",
+    "children's fiction",
+    "children's stories",
+    "criticism and interpretation",
+    "drama",
+    "english literature",
+    "fantasy",
+    "fantasy fiction",
+    "fiction",
+    "fiction, fantasy, general",
+    "fiction, general",
+    "fiction, historical, general",
+    "fiction, science fiction, general",
+    "general",
+    "historical fiction",
+    "history",
+    "history and criticism",
+    "juvenile fiction",
+    "juvenile literature",
+    "literature",
+    "nonfiction, arts and sciences",
+    "novels",
+    "poetry and drama",
+    "science fiction"
+  ]
+}

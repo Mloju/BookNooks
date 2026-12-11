@@ -1,0 +1,600 @@
+{
+  "generated_on": "2026-12-11",
+  "status": "2 completed reviewers",
+  "reviewer_count": 2,
+  "reviewer_codes": [
+    "R01",
+    "R02"
+  ],
+  "reviewers": [
+    {
+      "reviewer_code": "R01",
+      "role": "classmate, not on the team",
+      "independent_of_development": "yes",
+      "rows_answered": 96,
+      "rows_total": 96,
+      "complete": true,
+      "problems": []
+    },
+    {
+      "reviewer_code": "R02",
+      "role": "classmate, not on the team",
+      "independent_of_development": "yes",
+      "rows_answered": 96,
+      "rows_total": 96,
+      "complete": true,
+      "problems": []
+    }
+  ],
+  "rating_rows_completed": 192,
+  "rating_distribution": {
+    "3": 8,
+    "4": 51,
+    "5": 133
+  },
+  "rating_distribution_by_reviewer": {
+    "R01": {
+      "4": 10,
+      "5": 86
+    },
+    "R02": {
+      "3": 8,
+      "4": 41,
+      "5": 47
+    }
+  },
+  "protocol_deviations": {
+    "mood_accuracy_on_rows_without_usable_description_ignored": {
+      "R01": 15
+    }
+  },
+  "catalog_note": "The 96-row packet is ranked from the catalog the app uses, data/processed/books_sample_5000_with_moods_v2.csv (mood tagger v2). The earlier v1 packet is archived in results/experiments/archive_v1_packet/.",
+  "method_results": {
+    "genre": {
+      "all": {
+        "items": 24,
+        "ratings": 48,
+        "mean_relevance_1_5": 4.62,
+        "sd_of_item_means": 0.42,
+        "ci95_bootstrap": [
+          4.46,
+          4.77
+        ],
+        "mood_labels_accurate": {
+          "no": 10,
+          "yes": 13,
+          "uncertain": 1
+        },
+        "mood_yes_share_of_yes_no": 0.57
+      },
+      "usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.71,
+        "sd_of_item_means": 0.33,
+        "ci95_bootstrap": [
+          4.5,
+          4.88
+        ],
+        "mood_labels_accurate": {
+          "no": 10,
+          "yes": 13,
+          "uncertain": 1
+        },
+        "mood_yes_share_of_yes_no": 0.57
+      },
+      "no_usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.54,
+        "sd_of_item_means": 0.5,
+        "ci95_bootstrap": [
+          4.25,
+          4.79
+        ],
+        "mood_labels_accurate": {},
+        "mood_yes_share_of_yes_no": null
+      },
+      "by_profile": {
+        "adventure seeker": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.58,
+          "sd_of_item_means": 0.38,
+          "ci95_bootstrap": [
+            4.33,
+            4.83
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        },
+        "curious explorer": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.75,
+          "sd_of_item_means": 0.27,
+          "ci95_bootstrap": [
+            4.58,
+            4.92
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        },
+        "mystery solver": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.83,
+          "sd_of_item_means": 0.41,
+          "ci95_bootstrap": [
+            4.5,
+            5
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        },
+        "romance reader": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.33,
+          "sd_of_item_means": 0.52,
+          "ci95_bootstrap": [
+            3.92,
+            4.67
+          ],
+          "mood_labels_accurate": {
+            "no": 1,
+            "yes": 4,
+            "uncertain": 1
+          },
+          "mood_yes_share_of_yes_no": 0.8
+        }
+      },
+      "per_reviewer_mean": {
+        "R01": 4.88,
+        "R02": 4.38
+      },
+      "per_reviewer_ci95_bootstrap": {
+        "R01": [
+          4.71,
+          5
+        ],
+        "R02": [
+          4.08,
+          4.62
+        ]
+      }
+    },
+    "tfidf": {
+      "all": {
+        "items": 24,
+        "ratings": 48,
+        "mean_relevance_1_5": 4.6,
+        "sd_of_item_means": 0.42,
+        "ci95_bootstrap": [
+          4.44,
+          4.75
+        ],
+        "mood_labels_accurate": {
+          "no": 10,
+          "yes": 10,
+          "uncertain": 4
+        },
+        "mood_yes_share_of_yes_no": 0.5
+      },
+      "usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.62,
+        "sd_of_item_means": 0.38,
+        "ci95_bootstrap": [
+          4.42,
+          4.79
+        ],
+        "mood_labels_accurate": {
+          "no": 10,
+          "yes": 10,
+          "uncertain": 4
+        },
+        "mood_yes_share_of_yes_no": 0.5
+      },
+      "no_usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.58,
+        "sd_of_item_means": 0.47,
+        "ci95_bootstrap": [
+          4.33,
+          4.83
+        ],
+        "mood_labels_accurate": {},
+        "mood_yes_share_of_yes_no": null
+      },
+      "by_profile": {
+        "adventure seeker": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.5,
+          "sd_of_item_means": 0.0,
+          "ci95_bootstrap": [
+            4.5,
+            4.5
+          ],
+          "mood_labels_accurate": {
+            "no": 5,
+            "yes": 1
+          },
+          "mood_yes_share_of_yes_no": 0.17
+        },
+        "curious explorer": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.92,
+          "sd_of_item_means": 0.2,
+          "ci95_bootstrap": [
+            4.75,
+            5
+          ],
+          "mood_labels_accurate": {
+            "uncertain": 1,
+            "no": 2,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.6
+        },
+        "mystery solver": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.75,
+          "sd_of_item_means": 0.42,
+          "ci95_bootstrap": [
+            4.42,
+            5
+          ],
+          "mood_labels_accurate": {
+            "uncertain": 1,
+            "yes": 3,
+            "no": 2
+          },
+          "mood_yes_share_of_yes_no": 0.6
+        },
+        "romance reader": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.25,
+          "sd_of_item_means": 0.52,
+          "ci95_bootstrap": [
+            3.92,
+            4.67
+          ],
+          "mood_labels_accurate": {
+            "uncertain": 2,
+            "no": 1,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.75
+        }
+      },
+      "per_reviewer_mean": {
+        "R01": 4.88,
+        "R02": 4.33
+      },
+      "per_reviewer_ci95_bootstrap": {
+        "R01": [
+          4.71,
+          5
+        ],
+        "R02": [
+          4.08,
+          4.58
+        ]
+      }
+    },
+    "mood": {
+      "all": {
+        "items": 24,
+        "ratings": 48,
+        "mean_relevance_1_5": 4.67,
+        "sd_of_item_means": 0.35,
+        "ci95_bootstrap": [
+          4.52,
+          4.79
+        ],
+        "mood_labels_accurate": {
+          "no": 13,
+          "yes": 11
+        },
+        "mood_yes_share_of_yes_no": 0.46
+      },
+      "usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.71,
+        "sd_of_item_means": 0.33,
+        "ci95_bootstrap": [
+          4.54,
+          4.88
+        ],
+        "mood_labels_accurate": {
+          "no": 13,
+          "yes": 11
+        },
+        "mood_yes_share_of_yes_no": 0.46
+      },
+      "no_usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.62,
+        "sd_of_item_means": 0.38,
+        "ci95_bootstrap": [
+          4.42,
+          4.83
+        ],
+        "mood_labels_accurate": {},
+        "mood_yes_share_of_yes_no": null
+      },
+      "by_profile": {
+        "adventure seeker": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.58,
+          "sd_of_item_means": 0.38,
+          "ci95_bootstrap": [
+            4.33,
+            4.83
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        },
+        "curious explorer": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.75,
+          "sd_of_item_means": 0.27,
+          "ci95_bootstrap": [
+            4.58,
+            4.92
+          ],
+          "mood_labels_accurate": {
+            "no": 4,
+            "yes": 2
+          },
+          "mood_yes_share_of_yes_no": 0.33
+        },
+        "mystery solver": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.92,
+          "sd_of_item_means": 0.2,
+          "ci95_bootstrap": [
+            4.75,
+            5
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        },
+        "romance reader": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.42,
+          "sd_of_item_means": 0.38,
+          "ci95_bootstrap": [
+            4.17,
+            4.67
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        }
+      },
+      "per_reviewer_mean": {
+        "R01": 4.92,
+        "R02": 4.42
+      },
+      "per_reviewer_ci95_bootstrap": {
+        "R01": [
+          4.79,
+          5
+        ],
+        "R02": [
+          4.17,
+          4.67
+        ]
+      }
+    },
+    "guided": {
+      "all": {
+        "items": 24,
+        "ratings": 48,
+        "mean_relevance_1_5": 4.71,
+        "sd_of_item_means": 0.33,
+        "ci95_bootstrap": [
+          4.56,
+          4.81
+        ],
+        "mood_labels_accurate": {
+          "no": 11,
+          "yes": 11,
+          "uncertain": 2
+        },
+        "mood_yes_share_of_yes_no": 0.5
+      },
+      "usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.71,
+        "sd_of_item_means": 0.33,
+        "ci95_bootstrap": [
+          4.54,
+          4.88
+        ],
+        "mood_labels_accurate": {
+          "no": 11,
+          "yes": 11,
+          "uncertain": 2
+        },
+        "mood_yes_share_of_yes_no": 0.5
+      },
+      "no_usable_description": {
+        "items": 12,
+        "ratings": 24,
+        "mean_relevance_1_5": 4.71,
+        "sd_of_item_means": 0.33,
+        "ci95_bootstrap": [
+          4.5,
+          4.88
+        ],
+        "mood_labels_accurate": {},
+        "mood_yes_share_of_yes_no": null
+      },
+      "by_profile": {
+        "adventure seeker": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.58,
+          "sd_of_item_means": 0.2,
+          "ci95_bootstrap": [
+            4.5,
+            4.75
+          ],
+          "mood_labels_accurate": {
+            "no": 4,
+            "yes": 2
+          },
+          "mood_yes_share_of_yes_no": 0.33
+        },
+        "curious explorer": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.92,
+          "sd_of_item_means": 0.2,
+          "ci95_bootstrap": [
+            4.75,
+            5
+          ],
+          "mood_labels_accurate": {
+            "uncertain": 1,
+            "no": 2,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.6
+        },
+        "mystery solver": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.92,
+          "sd_of_item_means": 0.2,
+          "ci95_bootstrap": [
+            4.75,
+            5
+          ],
+          "mood_labels_accurate": {
+            "uncertain": 1,
+            "yes": 3,
+            "no": 2
+          },
+          "mood_yes_share_of_yes_no": 0.6
+        },
+        "romance reader": {
+          "items": 6,
+          "ratings": 12,
+          "mean_relevance_1_5": 4.42,
+          "sd_of_item_means": 0.38,
+          "ci95_bootstrap": [
+            4.17,
+            4.67
+          ],
+          "mood_labels_accurate": {
+            "no": 3,
+            "yes": 3
+          },
+          "mood_yes_share_of_yes_no": 0.5
+        }
+      },
+      "per_reviewer_mean": {
+        "R01": 4.92,
+        "R02": 4.5
+      },
+      "per_reviewer_ci95_bootstrap": {
+        "R01": [
+          4.79,
+          5
+        ],
+        "R02": [
+          4.25,
+          4.71
+        ]
+      }
+    }
+  },
+  "inter_rater_agreement": {
+    "krippendorff_alpha_interval_relevance": -0.0846,
+    "krippendorff_alpha_nominal_mood_accuracy": -0.4599,
+    "reviewer_pairs_on_same_item": 96,
+    "exact_agreement": 0.5104,
+    "within_one_point": 0.9375
+  },
+  "human_vs_ai_judge": {
+    "note": "The AI judge (claude-opus-5-5) is a single machine rater, not a human. It rated the archived v1 packet; scores are matched to this packet by profile and book, so only overlapping rows count.",
+    "packets": {
+      "ai_judge": "v1 sheets (archive_v1_packet/, ranked from books_sample_5000_with_moods.csv, mood tagger v1)",
+      "human_reviewers": "v2 sheets (human_comparison_key.csv, ranked from books_sample_5000_with_moods_v2.csv, mood tagger v2)",
+      "distinct_profile_book_pairs_v1": 54,
+      "distinct_profile_book_pairs_v2": 51,
+      "pairs_in_both": 38
+    },
+    "rows_with_ai_score": 76,
+    "items_compared": 76,
+    "spearman_item_mean_vs_ai": 0.3612,
+    "mean_human_minus_ai": 0.86,
+    "ai_mean_by_method": {
+      "genre": 3.71,
+      "tfidf": 3.65,
+      "mood": 4.08,
+      "guided": 4
+    },
+    "ai_rows_by_method": {
+      "genre": 24,
+      "tfidf": 23,
+      "mood": 13,
+      "guided": 16
+    },
+    "per_reviewer": {
+      "R01": {
+        "items_compared": 76,
+        "spearman_vs_ai": -0.0052,
+        "mean_minus_ai": 1.08
+      },
+      "R02": {
+        "items_compared": 76,
+        "spearman_vs_ai": 0.4563,
+        "mean_minus_ai": 0.64
+      }
+    }
+  },
+  "interpretation_rules": [
+    "Means are averaged per item first (each book-row weighs the same, whatever the number of raters).",
+    "Overlapping 95% intervals mean the methods are not distinguishable with this sample.",
+    "The sample is the top 3 per profile/method/description group; it does not measure the whole catalog."
+  ],
+  "keys": {
+    "reviewer_sheets": "results/experiments/human_reviews/recommendations",
+    "method_key_file": "results/experiments/human_comparison_key.csv"
+  }
+}

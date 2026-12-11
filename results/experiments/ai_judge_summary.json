@@ -1,0 +1,213 @@
+{
+  "rater": "AI judge (claude-opus-5-5), single rater. These are NOT human ratings.",
+  "limitations": [
+    "One AI rater: no inter-rater agreement can be computed.",
+    "AI judgments may differ systematically from human readers.",
+    "Sample covers the top 3 recommendations per profile/method/description stratum only.",
+    "Many rows repeat the same book across methods; the same book was given the same score each time."
+  ],
+  "method_relevance": {
+    "genre": {
+      "usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 4.17
+      },
+      "no_usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 3.25
+      },
+      "all": {
+        "n": 24,
+        "mean_relevance_1_5": 3.71
+      },
+      "mood_labels_accurate": {
+        "yes": 6,
+        "no": 2,
+        "uncertain": 4
+      }
+    },
+    "tfidf": {
+      "usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 3.58
+      },
+      "no_usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 3.67
+      },
+      "all": {
+        "n": 24,
+        "mean_relevance_1_5": 3.62
+      },
+      "mood_labels_accurate": {
+        "uncertain": 4,
+        "yes": 4,
+        "no": 4
+      }
+    },
+    "mood": {
+      "usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 3.33
+      },
+      "no_usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 3.58
+      },
+      "all": {
+        "n": 24,
+        "mean_relevance_1_5": 3.46
+      },
+      "mood_labels_accurate": {
+        "uncertain": 6,
+        "yes": 3,
+        "no": 3
+      }
+    },
+    "guided": {
+      "usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 4.33
+      },
+      "no_usable_description": {
+        "n": 12,
+        "mean_relevance_1_5": 3.67
+      },
+      "all": {
+        "n": 24,
+        "mean_relevance_1_5": 4
+      },
+      "mood_labels_accurate": {
+        "uncertain": 6,
+        "yes": 5,
+        "no": 1
+      }
+    }
+  },
+  "mood_tagger_vs_ai_judge": {
+    "books": 25,
+    "exact_match": 2,
+    "mean_jaccard_overlap": 0.35,
+    "per_label": {
+      "hopeful": {
+        "tagger_used": 3,
+        "judge_used": 4,
+        "agreed": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "dark": {
+        "tagger_used": 6,
+        "judge_used": 4,
+        "agreed": 2,
+        "precision": 0.33,
+        "recall": 0.5
+      },
+      "suspenseful": {
+        "tagger_used": 16,
+        "judge_used": 7,
+        "agreed": 6,
+        "precision": 0.38,
+        "recall": 0.86
+      },
+      "adventurous": {
+        "tagger_used": 8,
+        "judge_used": 8,
+        "agreed": 4,
+        "precision": 0.5,
+        "recall": 0.5
+      },
+      "romantic": {
+        "tagger_used": 10,
+        "judge_used": 4,
+        "agreed": 4,
+        "precision": 0.4,
+        "recall": 1.0
+      },
+      "reflective": {
+        "tagger_used": 3,
+        "judge_used": 4,
+        "agreed": 3,
+        "precision": 1.0,
+        "recall": 0.75
+      },
+      "mysterious": {
+        "tagger_used": 5,
+        "judge_used": 7,
+        "agreed": 3,
+        "precision": 0.6,
+        "recall": 0.43
+      },
+      "humorous": {
+        "tagger_used": 1,
+        "judge_used": 4,
+        "agreed": 1,
+        "precision": 1.0,
+        "recall": 0.25
+      }
+    }
+  },
+  "mood_tagger_v2_vs_ai_judge": {
+    "books": 25,
+    "exact_match": 5,
+    "mean_jaccard_overlap": 0.5,
+    "per_label": {
+      "hopeful": {
+        "tagger_used": 5,
+        "judge_used": 4,
+        "agreed": 3,
+        "precision": 0.6,
+        "recall": 0.75
+      },
+      "dark": {
+        "tagger_used": 6,
+        "judge_used": 4,
+        "agreed": 3,
+        "precision": 0.5,
+        "recall": 0.75
+      },
+      "suspenseful": {
+        "tagger_used": 5,
+        "judge_used": 7,
+        "agreed": 3,
+        "precision": 0.6,
+        "recall": 0.43
+      },
+      "adventurous": {
+        "tagger_used": 10,
+        "judge_used": 8,
+        "agreed": 7,
+        "precision": 0.7,
+        "recall": 0.88
+      },
+      "romantic": {
+        "tagger_used": 6,
+        "judge_used": 4,
+        "agreed": 3,
+        "precision": 0.5,
+        "recall": 0.75
+      },
+      "reflective": {
+        "tagger_used": 5,
+        "judge_used": 4,
+        "agreed": 3,
+        "precision": 0.6,
+        "recall": 0.75
+      },
+      "mysterious": {
+        "tagger_used": 11,
+        "judge_used": 7,
+        "agreed": 5,
+        "precision": 0.45,
+        "recall": 0.71
+      },
+      "humorous": {
+        "tagger_used": 4,
+        "judge_used": 4,
+        "agreed": 3,
+        "precision": 0.75,
+        "recall": 0.75
+      }
+    }
+  }
+}

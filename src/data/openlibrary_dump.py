@@ -87,7 +87,7 @@ def _row(work_id: str, record: dict) -> dict | None:
         "description": description,
         "description_word_count": len(description.split()),
         "genres": genres,
-        "mood_tags": tag_mood(description),
+        "mood_tags": tag_mood(description, genres),
         "source_url": f"{BASE_URL}{work_id}",
         "rights_notes": RIGHTS_NOTE,
         "details_retrieved": True,

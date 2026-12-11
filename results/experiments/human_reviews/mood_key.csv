@@ -1,0 +1,66 @@
+﻿review_id,book_id,sample,evidence_shown,description_word_count,model_mood_tags_v1,model_mood_tags_v2
+c3d565cea4cb,/works/OL453881W,original,description,57,undetermined,undetermined
+ea01b0bce416,/works/OL549474W,original,description,186,suspenseful,humorous; adventurous; suspenseful
+6a317831008d,/works/OL20035234W,original,description,275,suspenseful; romantic,adventurous; romantic; suspenseful
+bfe86423a610,/works/OL166513W,original,description,60,suspenseful,mysterious
+c91a3bee4f66,/works/OL24349632W,original,description,150,suspenseful; romantic; mysterious,romantic; mysterious
+a9099bfd25fb,/works/OL17947331W,original,description,243,suspenseful,suspenseful; mysterious; dark
+ba22f0094550,/works/OL19991976W,original,description,96,dark; suspenseful,dark; reflective; suspenseful
+e27e5c750358,/works/OL17551397W,original,description,177,hopeful; suspenseful; romantic,adventurous; hopeful
+22bf0748d36b,/works/OL19856932W,original,description,52,dark; mysterious,mysterious
+b2d67ed355c8,/works/OL73303W,original,description,145,dark; suspenseful; romantic; adventurous; mysterious,mysterious; adventurous; hopeful
+2ff43ea16d6a,/works/OL877876W,original,description,102,suspenseful,mysterious
+f12e6ee120b4,/works/OL20371044W,original,description,171,dark; suspenseful; reflective,reflective; humorous; mysterious
+7baef3a7022b,/works/OL43472911W,original,description,342,dark; suspenseful; romantic; adventurous,romantic; dark; suspenseful
+b70c5508aabd,/works/OL23213611W,original,description,136,mysterious,mysterious
+e4edad1316e0,/works/OL15107693W,original,description,117,suspenseful; romantic,romantic; mysterious
+6639aca8ce3d,/works/OL5695916W,original,description,111,romantic; adventurous,romantic; adventurous
+a4020bfdce8c,/works/OL20032120W,original,description,135,undetermined,dark; adventurous
+96e8917be9b4,/works/OL21267334W,original,description,161,reflective; adventurous,reflective; adventurous
+2acc8978fe8f,/works/OL18559375W,original,description,234,romantic; reflective; adventurous,reflective; romantic
+3fcd1659cbb6,/works/OL17479868W,original,description,70,suspenseful; romantic,adventurous; hopeful; dark
+7e686ec526ef,/works/OL27959621W,original,description,99,suspenseful; adventurous,adventurous; reflective
+40d5304c9605,/works/OL20058935W,original,description,167,hopeful; dark; suspenseful; adventurous,dark; humorous; mysterious
+476989b368b4,/works/OL21185765W,original,description,214,adventurous,adventurous
+4fcb6328efcd,/works/OL20879973W,original,description,157,hopeful; suspenseful; romantic; mysterious,mysterious; hopeful
+6769d98cb526,/works/OL9006120W,original,description,170,humorous,hopeful; humorous
+370b0c9cc1fd,/works/OL14873311W,holdout_desc,description,191,hopeful,reflective; hopeful
+cf31ae5f5788,/works/OL5689855W,holdout_desc,description,52,suspenseful; romantic; reflective; adventurous,romantic; mysterious; adventurous
+214941295fa5,/works/OL19705793W,holdout_desc,description,96,undetermined,undetermined
+ba10cb63b192,/works/OL19987052W,holdout_desc,description,199,suspenseful; humorous,mysterious; humorous
+838d43573810,/works/OL44442162W,holdout_desc,description,105,undetermined,undetermined
+f99d325568ec,/works/OL16183983W,holdout_desc,description,162,hopeful; suspenseful; adventurous; mysterious,mysterious; adventurous; dark
+a0b0e5fde19a,/works/OL1686638W,holdout_desc,description,55,undetermined,dark
+2d74c6078097,/works/OL1979169W,holdout_desc,description,151,dark; suspenseful; romantic; mysterious,romantic; mysterious; suspenseful
+b872ed16580e,/works/OL23266103W,holdout_desc,description,113,undetermined,adventurous
+0b658d0816dc,/works/OL1905803W,holdout_desc,description,186,romantic; reflective,romantic; reflective
+dc47737f9d05,/works/OL19717272W,holdout_desc,description,51,adventurous,undetermined
+91f195dce625,/works/OL15184422W,holdout_desc,description,136,romantic; reflective; adventurous,romantic; adventurous; reflective
+7a5ee1e9f405,/works/OL16769431W,holdout_desc,description,129,dark,dark; romantic; suspenseful
+a418c74d9594,/works/OL29235148W,holdout_desc,description,87,romantic,undetermined
+48298f29f027,/works/OL14854383W,holdout_desc,description,57,adventurous,romantic
+fff23e97be2d,/works/OL16813597W,holdout_desc,description,201,hopeful; suspenseful; reflective,mysterious; hopeful; reflective
+e9ba41697127,/works/OL17762239W,holdout_desc,description,97,dark; suspenseful; romantic,adventurous; mysterious
+3e8d51fe280f,/works/OL149144W,holdout_desc,description,160,dark,dark
+ad4fd16e7867,/works/OL5683838W,holdout_desc,description,177,suspenseful; reflective,romantic; dark; reflective
+5cfac0c01e0b,/works/OL8115266W,holdout_desc,description,88,suspenseful,mysterious
+ecd8b7d0f853,/works/OL31102953W,holdout_subj,subjects only,0,unknown,suspenseful; mysterious
+b7e5631a0943,/works/OL17925230W,holdout_subj,subjects only,0,unknown,undetermined
+9b9e97fb370b,/works/OL4457663W,holdout_subj,subjects only,0,unknown,reflective
+0eb2c44b2a06,/works/OL44456106W,holdout_subj,subjects only,0,unknown,undetermined
+7d7acabcb3df,/works/OL6027450W,holdout_subj,subjects only,0,unknown,undetermined
+e5d7f7fb7b16,/works/OL8152989W,holdout_subj,subjects only,0,unknown,suspenseful; mysterious
+0868241b6ad9,/works/OL1239286W,holdout_subj,subjects only,0,unknown,reflective
+7d35d037037d,/works/OL14949631W,holdout_subj,subjects only,0,unknown,adventurous
+6994a5246f16,/works/OL27976039W,holdout_subj,subjects only,0,unknown,dark
+ad8b31f1c603,/works/OL8809378W,holdout_subj,subjects only,0,unknown,undetermined
+2f773b38fea5,/works/OL32441080W,holdout_subj,subjects only,0,unknown,undetermined
+d6f0c5610d23,/works/OL9501942W,holdout_subj,subjects only,0,unknown,undetermined
+a9a6faad36c5,/works/OL36128371W,holdout_subj,subjects only,0,unknown,suspenseful; mysterious
+6653a9e7c1f5,/works/OL45166974W,holdout_subj,subjects only,0,unknown,reflective
+a1a38b9c7855,/works/OL39191444W,holdout_subj,subjects only,0,unknown,undetermined
+a08165d0827a,/works/OL41593904W,holdout_subj,subjects only,0,unknown,mysterious
+4ff86fef544f,/works/OL3355347W,holdout_subj,subjects only,0,unknown,undetermined
+a2fb8e337940,/works/OL45916940W,holdout_subj,subjects only,0,unknown,undetermined
+7d2d30fce3d2,/works/OL21513483W,holdout_subj,subjects only,0,unknown,adventurous
+461d7f13d86d,/works/OL28999960W,holdout_subj,subjects only,0,unknown,undetermined

@@ -1,19 +1,11 @@
-"""Interactive terminal recommender for BookNooks."""
+"""Terminal version of BookNooks: run `python3 -m src.recommendation.terminal`."""
 
 import argparse
-import csv
 from pathlib import Path
 
+from src.catalog import load_catalog
+from src.config import CATALOG_PATH as DEFAULT_CATALOG
 from src.recommendation.engine import READER_PROFILES, recommend
-
-
-PROJECT_DIR = Path(__file__).resolve().parents[2]
-DEFAULT_CATALOG = PROJECT_DIR / "data" / "processed" / "books_sample_5000_with_moods.csv"
-
-
-def load_catalog(path: Path) -> list[dict]:
-    with path.open(encoding="utf-8-sig", newline="") as file:
-        return list(csv.DictReader(file))
 
 
 def prompt_choice(prompt: str, options: list[str]) -> str:
@@ -69,7 +61,7 @@ def run(catalog_path: Path = DEFAULT_CATALOG, strategy: str = "genre") -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Find five books in the BookNooks catalog")
     parser.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
-    parser.add_argument("--strategy", choices=("genre", "tfidf", "mood"), default="genre")
+    parser.add_argument("--strategy", choices=("genre", "tfidf", "mood", "guided"), default="genre")
     args = parser.parse_args()
     run(args.catalog, args.strategy)
 

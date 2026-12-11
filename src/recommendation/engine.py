@@ -1,4 +1,18 @@
-"""Recommendation strategies for the BookNooks catalog."""
+"""The heart of BookNooks: give every book a score, then return the highest-scoring ones.
+
+Three signals, each a number from 0 (no match) to 1 (perfect match):
+  genre  – how many requested genre words appear in the book's Open Library subjects
+  mood   – how many requested feelings appear in the book's mood_tags
+  tfidf  – how similar the book's text (title, author, genres, description) is to
+           everything the reader typed. TF-IDF = "Term Frequency-Inverse Document
+           Frequency": rare, specific words like "dragons" count more than common ones.
+
+A "strategy" decides how the signals are mixed into one final score:
+  genre   score = genre
+  tfidf   score = 0.5*genre + 0.5*tfidf
+  mood    score = 0.7*genre + 0.3*mood
+  guided  score = 0.5*genre + 0.3*tfidf + 0.2*mood   (the app's default)
+"""
 
 from __future__ import annotations
 
@@ -31,6 +45,7 @@ READER_PROFILES = {
 
 
 def tokens(value: str) -> set[str]:
+    """Split text into a set of lowercase words: "Science Fiction!" -> {"science", "fiction"}."""
     return set(re.findall(r"[a-z0-9]+", (value or "").casefold()))
 
 
@@ -39,6 +54,7 @@ def _field(book: dict, name: str) -> str:
 
 
 def _genre_score(book: dict, wanted_genres: set[str]) -> float:
+    """Fraction of wanted genre words found in the book's genres (0.0 to 1.0)."""
     if not wanted_genres:
         return 0.0
     book_genres = tokens(_field(book, "genres"))
@@ -48,10 +64,19 @@ def _genre_score(book: dict, wanted_genres: set[str]) -> float:
 
 
 def _mood_score(book: dict, wanted_moods: set[str]) -> float:
+    """Fraction of wanted feelings found in the book's mood tags (0.0 to 1.0)."""
     if not wanted_moods:
         return 0.0
     book_moods = tokens(_field(book, "mood_tags"))
     return len(wanted_moods & book_moods) / len(wanted_moods)
+
+
+def _eligible_books(catalog: list[dict], wanted_genres: set[str], strategy: str) -> list[dict]:
+    """For text-based strategies, only consider books with a real genre match (if any exist)."""
+    if strategy not in {"tfidf", "guided"} or not wanted_genres:
+        return catalog
+    matches = [book for book in catalog if _genre_score(book, wanted_genres) > 0]
+    return matches if matches else catalog
 
 
 def recommend(
@@ -70,6 +95,7 @@ def recommend(
         return []
 
     wanted_genres, wanted_moods = tokens(genres), tokens(moods)
+    catalog = _eligible_books(catalog, wanted_genres, strategy)
     query_terms = " ".join(part for part in (genres, moods, query) if part).strip()
     tfidf_scores = [0.0] * len(catalog)
     if strategy in {"tfidf", "guided"} and query_terms:

@@ -1,7 +1,7 @@
 {
-  "created_at_utc": "2026-11-07T00:08:04.447184+00:00",
-  "dataset": "data/processed/books_sample_5000_with_moods.csv",
-  "dataset_sha256": "e0c35e5b20c4c91f921ccc1776cfddae5c9e2a98e676f0e57c55480c5cde1459",
+  "created_at_utc": "2026-11-28T03:59:02.256752+00:00",
+  "dataset": "data/processed/books_sample_5000_with_moods_v2.csv",
+  "dataset_sha256": "db9792ff787037b3fbc31e61a752d0cd7b7a17334e3a52fbe3e2d3aa6ea9812c",
   "sample_seed": 20261023,
   "per_profile_method_description_group": 3,
   "profiles": [
@@ -21,13 +21,9 @@
   "rating_rows": 96,
   "blinded_sheet": "human_comparison_ratings.csv",
   "method_key": "human_comparison_key.csv",
-  "independent_mood_review": {
-    "rows": 25,
-    "sheet": "human_mood_review.csv",
-    "key": "human_mood_review_key.csv",
-    "description_threshold_words": 50,
-    "instruction": "Annotate zero or more moods from hopeful, dark, suspenseful, adventurous, romantic, reflective, mysterious, humorous. Use semicolon-separated labels; leave blank if no mood can be judged. Do not view the key until annotation is complete."
-  },
+  "mood_tagger_version": "v2",
+  "independent_mood_review": "Not regenerated; see results/experiments/human_reviews/mood_key.csv (v1 and v2 labels).",
+  "superseded_packet": "results/experiments/archive_v1_packet/ (v1 tags; referenced by ai_judge_ratings.csv)",
   "status": "Prepared for human ratings; no human judgments are present yet.",
   "limitations": "Top-ranked items are sampled within each method/profile/description stratum, so this is a top-of-list sample and does not estimate full-catalog relevance. The same title may appear more than once because its presentation and ranking context differ."
 }

@@ -1,0 +1,69 @@
+{
+  "status": "PILOT. Kept separate from the original 1-5 rating results; not merged with them.",
+  "reason": "Ceiling effect in the 1-5 relevance sheet (R01: 86 of 96 rows rated 5).",
+  "catalog": "data/processed/books_sample_5000_with_moods_v2.csv",
+  "catalog_sha256": "db9792ff787037b3fbc31e61a752d0cd7b7a17334e3a52fbe3e2d3aa6ea9812c",
+  "seed": 20261204,
+  "top_k": 5,
+  "profiles": [
+    "adventure seeker",
+    "mystery solver",
+    "romance reader",
+    "curious explorer"
+  ],
+  "methods": [
+    "genre",
+    "tfidf",
+    "mood",
+    "guided"
+  ],
+  "comparisons_per_reviewer": 21,
+  "unique_comparisons": 19,
+  "consistency_repeats": 2,
+  "dropped_pairs": [
+    {
+      "profile": "mystery solver",
+      "methods": [
+        "genre",
+        "mood"
+      ],
+      "reason": "same five books"
+    },
+    {
+      "profile": "mystery solver",
+      "methods": [
+        "tfidf",
+        "guided"
+      ],
+      "reason": "same five books"
+    },
+    {
+      "profile": "curious explorer",
+      "methods": [
+        "genre",
+        "tfidf"
+      ],
+      "reason": "same five books"
+    },
+    {
+      "profile": "curious explorer",
+      "methods": [
+        "genre",
+        "guided"
+      ],
+      "reason": "same five books"
+    },
+    {
+      "profile": "curious explorer",
+      "methods": [
+        "tfidf",
+        "guided"
+      ],
+      "reason": "same five books"
+    }
+  ],
+  "shown_per_book": "title, author, first 6 subjects, first 45 words of the description. Mood tags, scores and method names are hidden.",
+  "question": "For a reader who wants <profile description>, which list would they rather receive? A, B, or same; then slight or clear.",
+  "analysis": "Per reviewer: wins/losses/ties per method pair (repeats excluded), each method's win share (ties count half), exact two-sided sign test per pair with ties excluded, share of non-tie answers, and consistency on the side-swapped repeats. Combined only with 2+ reviewers.",
+  "limitations": "Pilot size: 4 profiles, so each method pair has at most 4 judgments per reviewer. It tests whether the task discriminates, not which method is best."
+}

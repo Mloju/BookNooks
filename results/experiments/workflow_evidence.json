@@ -1,0 +1,257 @@
+{
+  "generated_on": "2026-12-11",
+  "catalog": "books_sample_5000_with_moods_v2.csv",
+  "example_run": {
+    "request": {
+      "picked_genres": [
+        "Mystery"
+      ],
+      "typed_genres": "",
+      "picked_feelings": [],
+      "typed_feeling": "suspenseful",
+      "strategy": "guided"
+    },
+    "understood_genres": "mystery",
+    "understood_moods": "suspenseful",
+    "results": [
+      {
+        "title": "In the dark",
+        "book_id": "/works/OL5281060W",
+        "matched_genres": [
+          "Mystery & Thrillers -- Mystery",
+          "Mystery & Thrillers -- Thrillers",
+          "Fiction, mystery & detective, general",
+          "Mystery and crime"
+        ],
+        "genre_match": 1.0,
+        "mood_tags": "suspenseful; mysterious",
+        "description_words": 0
+      },
+      {
+        "title": "The Janes",
+        "book_id": "/works/OL20639494W",
+        "matched_genres": [
+          "Fiction, mystery & detective, women sleuths",
+          "Fiction, mystery & detective, police procedural",
+          "Mystery and crime"
+        ],
+        "genre_match": 1.0,
+        "mood_tags": "mysterious; suspenseful",
+        "description_words": 0
+      },
+      {
+        "title": "Retribution",
+        "book_id": "/works/OL31106963W",
+        "matched_genres": [
+          "Fiction, mystery & detective, general",
+          "Mystery and crime"
+        ],
+        "genre_match": 1.0,
+        "mood_tags": "mysterious; suspenseful",
+        "description_words": 0
+      },
+      {
+        "title": "Bad Blood",
+        "book_id": "/works/OL35736137W",
+        "matched_genres": [
+          "Fiction, mystery & detective, general",
+          "Mystery and crime"
+        ],
+        "genre_match": 1.0,
+        "mood_tags": "mysterious; suspenseful",
+        "description_words": 0
+      },
+      {
+        "title": "Do You Know Me Now?",
+        "book_id": "/works/OL9721237W",
+        "matched_genres": [
+          "Fiction, mystery & detective, general",
+          "Mystery and crime"
+        ],
+        "genre_match": 1.0,
+        "mood_tags": "mysterious; suspenseful",
+        "description_words": 0
+      }
+    ],
+    "results_with_no_genre_match": 0
+  },
+  "failure_case": {
+    "request": {
+      "picked_genres": [],
+      "typed_genres": "cookbook",
+      "picked_feelings": [],
+      "typed_feeling": "cozy",
+      "strategy": "guided"
+    },
+    "understood_genres": "cookbook",
+    "understood_moods": "hopeful",
+    "results": [
+      {
+        "title": "Yuletide Treasure",
+        "book_id": "/works/OL15857223W",
+        "matched_genres": [],
+        "genre_match": 0.0,
+        "mood_tags": "romantic; hopeful",
+        "description_words": 113
+      },
+      {
+        "title": "Xiao e yu, zui pa shui",
+        "book_id": "/works/OL20014463W",
+        "matched_genres": [],
+        "genre_match": 0.0,
+        "mood_tags": "hopeful",
+        "description_words": 16
+      },
+      {
+        "title": "Worst enemies, best friends",
+        "book_id": "/works/OL19702649W",
+        "matched_genres": [],
+        "genre_match": 0.0,
+        "mood_tags": "hopeful; mysterious",
+        "description_words": 76
+      },
+      {
+        "title": "Works (Lazy Tour of Apprentices / Tale of Two Cities)",
+        "book_id": "/works/OL14869637W",
+        "matched_genres": [],
+        "genre_match": 0.0,
+        "mood_tags": "dark; hopeful",
+        "description_words": 11
+      },
+      {
+        "title": "Works (Dombey and Son [1/?] / Tale of Two Cities)",
+        "book_id": "/works/OL17745915W",
+        "matched_genres": [],
+        "genre_match": 0.0,
+        "mood_tags": "dark; hopeful",
+        "description_words": 11
+      }
+    ],
+    "results_with_no_genre_match": 5
+  },
+  "path_alignment": {
+    "combinations": 16,
+    "identical": 16,
+    "rows": [
+      {
+        "profile": "adventure seeker",
+        "method": "genre",
+        "identical_top5": true
+      },
+      {
+        "profile": "adventure seeker",
+        "method": "tfidf",
+        "identical_top5": true
+      },
+      {
+        "profile": "adventure seeker",
+        "method": "mood",
+        "identical_top5": true
+      },
+      {
+        "profile": "adventure seeker",
+        "method": "guided",
+        "identical_top5": true
+      },
+      {
+        "profile": "mystery solver",
+        "method": "genre",
+        "identical_top5": true
+      },
+      {
+        "profile": "mystery solver",
+        "method": "tfidf",
+        "identical_top5": true
+      },
+      {
+        "profile": "mystery solver",
+        "method": "mood",
+        "identical_top5": true
+      },
+      {
+        "profile": "mystery solver",
+        "method": "guided",
+        "identical_top5": true
+      },
+      {
+        "profile": "romance reader",
+        "method": "genre",
+        "identical_top5": true
+      },
+      {
+        "profile": "romance reader",
+        "method": "tfidf",
+        "identical_top5": true
+      },
+      {
+        "profile": "romance reader",
+        "method": "mood",
+        "identical_top5": true
+      },
+      {
+        "profile": "romance reader",
+        "method": "guided",
+        "identical_top5": true
+      },
+      {
+        "profile": "curious explorer",
+        "method": "genre",
+        "identical_top5": true
+      },
+      {
+        "profile": "curious explorer",
+        "method": "tfidf",
+        "identical_top5": true
+      },
+      {
+        "profile": "curious explorer",
+        "method": "mood",
+        "identical_top5": true
+      },
+      {
+        "profile": "curious explorer",
+        "method": "guided",
+        "identical_top5": true
+      }
+    ],
+    "default_method": {
+      "app": "guided, labelled \"Guided blend (recommended)\" in the sidebar",
+      "terminal": "genre (--strategy default)"
+    }
+  },
+  "recommendation_errors": {
+    "rows": 96,
+    "reviewers": [
+      "R01",
+      "R02"
+    ],
+    "rows_rated_3_or_lower_by_any_reviewer": 8,
+    "by_method": {
+      "mood": 2,
+      "tfidf": 2,
+      "genre": 3,
+      "guided": 1
+    },
+    "rows_rated_2_or_lower_by_any_reviewer": 0
+  },
+  "mood_errors": {
+    "holdout_desc": {
+      "books": 20,
+      "tags_shown": 34,
+      "tags_no_reviewer_chose": 10,
+      "books_with_at_least_one_such_tag": 8,
+      "moods_both_reviewers_chose": 41,
+      "of_which_tagger_missed": 19
+    },
+    "holdout_subj": {
+      "books": 20,
+      "tags_shown": 13,
+      "tags_no_reviewer_chose": 0,
+      "books_with_at_least_one_such_tag": 0,
+      "moods_both_reviewers_chose": 24,
+      "of_which_tagger_missed": 13
+    }
+  },
+  "books_shown_with_no_mood": 1518,
+  "catalog_size": 5000
+}

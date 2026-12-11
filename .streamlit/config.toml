@@ -1,0 +1,9 @@
+# Streamlit reads this file automatically when you run `streamlit run app.py`
+# from the project folder. It sets the cozy colours and fonts.
+[theme]
+base = "light"
+primaryColor = "#B5651D"              # warm caramel: buttons and selected pills
+backgroundColor = "#FBF6EE"           # cream paper
+secondaryBackgroundColor = "#F2E8D9"  # sidebar and cards
+textColor = "#3E2F25"                 # dark cocoa ink
+font = "serif"

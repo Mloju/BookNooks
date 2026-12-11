@@ -1,0 +1,29 @@
+Hi, thanks again for doing the BookNook review. Your mood sheet is complete and we're keeping it.
+Could you please redo the recommendations sheet (attached, R02.csv)? In the first version, every book
+with a description got a 4 and every book without one got a 3, so the ratings didn't capture how well
+each book fits the reader.
+
+For each row, please fill in three columns:
+
+1. relevance_rating_1_5: how well does this book fit the reader described in profile_description?
+     1 = not a fit
+     2 = weak fit
+     3 = partial fit
+     4 = good fit
+     5 = excellent fit
+   Use the title, author, subjects and description. A missing description is not a reason to give a
+   lower score: judge from the title and subjects instead. Books that clearly don't match the reader
+   should get a 1 or 2, even if they have a long description. Please use the whole scale.
+
+2. mood_labels_accurate: do the mood_tags shown match the description?
+     yes, no or uncertain.
+   LEAVE THIS BLANK when the book has no description or only a very short one.
+
+3. reviewer_notes (optional): a few words on hard calls, in your own words.
+   Leave it blank if there's nothing to add.
+
+Some books appear more than once. Rate each row on its own. Please work on your own, don't edit any
+other columns, save the file as CSV with the same name (R02.csv), and send it back.
+It should take about 20-30 minutes. Only section 1 of REVIEWER_INSTRUCTIONS.md applies this time.
+
+Thank you!

@@ -1,0 +1,191 @@
+{
+  "generated_on": "2026-12-11",
+  "status": "PILOT, separate from the original 1-5 rating results",
+  "complete_reviewers": [
+    "P01"
+  ],
+  "reviewers": [
+    {
+      "reviewer_code": "P01",
+      "role": "independent classmate reviewer",
+      "independent_of_development": "yes",
+      "also_rated_original_sheets": "no",
+      "answered": 21,
+      "rows": 21,
+      "complete": true,
+      "problems": []
+    }
+  ],
+  "per_reviewer": {
+    "P01": {
+      "judgments": 19,
+      "non_tie_share": 1.0,
+      "clear_share_of_non_ties": 0.684,
+      "methods": {
+        "genre": {
+          "judgments": 9,
+          "wins": 3,
+          "ties": 0,
+          "losses": 6,
+          "win_share_ties_half": 0.333
+        },
+        "tfidf": {
+          "judgments": 9,
+          "wins": 7,
+          "ties": 0,
+          "losses": 2,
+          "win_share_ties_half": 0.778
+        },
+        "mood": {
+          "judgments": 11,
+          "wins": 4,
+          "ties": 0,
+          "losses": 7,
+          "win_share_ties_half": 0.364
+        },
+        "guided": {
+          "judgments": 9,
+          "wins": 5,
+          "ties": 0,
+          "losses": 4,
+          "win_share_ties_half": 0.556
+        }
+      },
+      "pairs": {
+        "genre vs tfidf": {
+          "judgments": 3,
+          "genre_wins": 0,
+          "tfidf_wins": 3,
+          "same": 0,
+          "sign_test_p": 0.25
+        },
+        "genre vs mood": {
+          "judgments": 3,
+          "genre_wins": 1,
+          "mood_wins": 2,
+          "same": 0,
+          "sign_test_p": 1.0
+        },
+        "genre vs guided": {
+          "judgments": 3,
+          "genre_wins": 2,
+          "guided_wins": 1,
+          "same": 0,
+          "sign_test_p": 1.0
+        },
+        "tfidf vs mood": {
+          "judgments": 4,
+          "tfidf_wins": 3,
+          "mood_wins": 1,
+          "same": 0,
+          "sign_test_p": 0.625
+        },
+        "tfidf vs guided": {
+          "judgments": 2,
+          "tfidf_wins": 1,
+          "guided_wins": 1,
+          "same": 0,
+          "sign_test_p": 1.0
+        },
+        "mood vs guided": {
+          "judgments": 4,
+          "mood_wins": 1,
+          "guided_wins": 3,
+          "same": 0,
+          "sign_test_p": 0.625
+        }
+      },
+      "consistency_on_repeats": "1 of 2"
+    }
+  },
+  "combined": null,
+  "combined_note": "Not computed: needs at least 2 complete pilot reviewers.",
+  "design_limits": {
+    "source": "keys/P01.csv (book lists only; identical for every reviewer)",
+    "unique_comparisons": 19,
+    "dropped_identical_lists": 5,
+    "comparisons_sharing_4_of_5_books": 8,
+    "pairs": {
+      "genre vs tfidf": {
+        "profiles_compared": 3,
+        "profiles_dropped_identical_lists": 1,
+        "shared_books_of_5": [
+          1,
+          4,
+          3
+        ],
+        "min_p_one_reviewer": 0.25,
+        "min_p_two_reviewers": 0.0312
+      },
+      "genre vs mood": {
+        "profiles_compared": 3,
+        "profiles_dropped_identical_lists": 1,
+        "shared_books_of_5": [
+          2,
+          1,
+          4
+        ],
+        "min_p_one_reviewer": 0.25,
+        "min_p_two_reviewers": 0.0312
+      },
+      "genre vs guided": {
+        "profiles_compared": 3,
+        "profiles_dropped_identical_lists": 1,
+        "shared_books_of_5": [
+          1,
+          4,
+          2
+        ],
+        "min_p_one_reviewer": 0.25,
+        "min_p_two_reviewers": 0.0312
+      },
+      "tfidf vs mood": {
+        "profiles_compared": 4,
+        "profiles_dropped_identical_lists": 0,
+        "shared_books_of_5": [
+          1,
+          4,
+          0,
+          4
+        ],
+        "min_p_one_reviewer": 0.125,
+        "min_p_two_reviewers": 0.0078
+      },
+      "tfidf vs guided": {
+        "profiles_compared": 2,
+        "profiles_dropped_identical_lists": 2,
+        "shared_books_of_5": [
+          1,
+          2
+        ],
+        "min_p_one_reviewer": 0.5,
+        "min_p_two_reviewers": 0.125
+      },
+      "mood vs guided": {
+        "profiles_compared": 4,
+        "profiles_dropped_identical_lists": 0,
+        "shared_books_of_5": [
+          4,
+          4,
+          3,
+          4
+        ],
+        "min_p_one_reviewer": 0.125,
+        "min_p_two_reviewers": 0.0078
+      }
+    },
+    "pairs_that_could_reach_p_below_0.05_with_two_unanimous_reviewers": [
+      "genre vs tfidf",
+      "genre vs mood",
+      "genre vs guided",
+      "tfidf vs mood",
+      "mood vs guided"
+    ],
+    "bonferroni_alpha_six_pairs": 0.0083,
+    "pairs_that_could_pass_bonferroni_with_two_unanimous_reviewers": [
+      "tfidf vs mood",
+      "mood vs guided"
+    ]
+  },
+  "interpretation": "Pilot only: at most 4 judgments per method pair per reviewer, so sign-test p-values are expected to be large. The pilot asks whether reviewers can express preferences (non-tie share, consistency), not which method is best."
+}
